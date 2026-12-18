@@ -1,0 +1,9 @@
+
+<Files 403.shtml>
+order allow,deny
+allow from all
+</Files>
+
+deny from 201.239.183.169
+deny from 186.133.246.129
+deny from 200.111.99.199

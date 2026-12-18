@@ -1,0 +1,223 @@
+/*emoticonos*/
+.emote{
+	width: 16px;
+	height: 16px;
+	background: transparent url(big4.gif) no-repeat;
+}
+.emote.sonrisa{ background-position: -10px -7px; }
+.emote.guino{ background-position: -34px -7px; }
+.emote.duda{ background-position: -58px -7px; }
+.emote.lengua{ background-position: -82px -7px; }
+.emote.alegre{ background-position: -106px -7px; }
+.emote.triste{ background-position: -130px -7px; }
+.emote.odio{ background-position: -154px -7px; }
+.emote.llorando{ background-position: -178px -7px; }
+.emote.endiablado{ background-position: -9px -27px; }
+.emote.serio{ background-position: -33px -27px; }
+.emote.duda2{ background-position: -57px -27px; }
+.emote.picaro{ background-position: -81px -27px; }
+.emote.timido{ background-position: -105px -27px; }
+.emote.sonrizota{ background-position: -129px -27px; }
+.emote.increible{ background-position: -153px -27px; }
+.emote.babas{ background-position: -177px -27px; }
+#comments-loading-mask{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: #fff;
+	opacity: .7;
+	filter: alpha(opacity=70);
+	z-index: 999;
+	display: none;
+}
+.dot-online-offline{
+	float: left;
+	width: 16px;
+	height: 16px;
+	background: url(http://o1.t26.net/images/big2v1.png);
+	display: none;
+}
+.dot-online-offline.Online, .dot-online-offline.online{
+	background-position: 0 -792px!important;
+	display: block;
+}
+.groupStaff .dot-online-offline{
+	width: 8px;
+	height: 8px;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	background: #CCC;
+	border: solid 1px white;
+	border-right: 0;
+	border-bottom: 0;
+}
+.groupStaff .dot-online-offline.online{
+	background: #46CE57;
+}
+#main #add-post #emoticons a img{
+	margin: 2px 3px;
+}
+#mdiv{
+	color: #333;
+	font-weight: bold;
+	margin-bottom: 10px;
+	padding: 10px;
+	text-align: center;
+	display: none;
+}
+#mdiv.ok{ background: #C4E19B; }
+#mdiv.error{ background: #fcc; }
+#user-metadata-profile .dot-online-offline{
+	float: left;
+	width: 16px;
+	height: 16px;
+	background: url(http://o1.t26.net/images/big2v1.png);
+}
+.box.lastUsers .list-element{
+	height: 32px!important;
+}
+.box.lastUsers .list-element a.user-avatar img{
+	margin: 2px;
+	width: 32px;
+	height: 32px;
+	float: left;
+}
+.box.lastUsers .list-element a.user-nick{
+	margin-left: 4px;
+}
+.box.lastUsers .list-element h4{
+	margin-left: 4px;
+	display: inline;
+}
+.box.lastUsers .list-element a.welcome{
+	float: right;
+	font-style: italic;
+	opacity: .6;
+	filter: alpha(opacity=60);
+}
+.box.lastUsers .list-element a.welcome:hover{
+	opacity: .9;
+	filter: alpha(opacity=90);
+	text-decoration: none;
+}
+.shout-footer .shout-act i.icon{
+	margin: 3px -3px 0 4px!important;
+}
+.reactivate-shout{
+	background-color: #9AFAB8;
+	background-color: rgba(154, 250, 184, .2);
+}
+.delete-shout-def{
+	background-color: #fcc;
+	background-color: rgba(255, 204, 204, .4);
+}
+/*
+.delete-shout, .reactivate-shout, .delete-shout-def{
+	padding: 7px 7px 0 0;
+	height: 23px;
+}
+.delete-shout i.icon, .reactivate-shout i.icon, .delete-shout-def i.icon{
+	margin-top: 1px!important; /* sin el important no va * /
+}
+.delete-shout{
+	background-color: rgba(255, 204, 204, 0.7);
+}
+.delete-shout-def{
+	background-color: rgb(255, 204, 204);
+}
+.reactivate-shout{
+	background-color: #9AFAB8;
+}
+*/
+#newsfeed .activity-element code{ width: 554px!important; }
+.activity-content.s-deleted, .activity-element.rs-deleted{
+	border: 1px solid red;
+	border-bottom: none;
+}
+.activity-content.s-deleted{
+	box-shadow: 0 1px 7px #f00;
+	-moz-box-shadow: 0 1px 7px #f00;
+	-webkit-box-shadow: 0 1px 7px #f00;
+}
+.shout-footer.s-deleted, .shout-footer.rs-deleted{
+	border: 1px solid red;
+	border-top: none;
+}
+.shout-footer.s-deleted{
+	box-shadow: 0 0px 7px #f00;
+	z-index: 100;
+}
+.myinput{
+	font: inherit;
+	color: inherit;
+	outline: none;
+	cursor: text;
+	padding: .4em 1em;
+	margin: 0;
+	display: inline-block;
+	position: relative;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border-radius: 4px;
+	background: #E4E4E4;
+	background: -moz-linear-gradient(top, #FCFCFC 0%, #EEE 100%);
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#FCFCFC), to(#EEE));
+	/* border-top: 1px solid #CCC;
+	border-right: 1px solid #C6C6C6;
+	border-bottom: 1px solid #AAA;
+	border-left: 1px solid #C6C6C6; */
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+	-moz-box-shadow: inset 0 1px 0 0 #f5f5f5, 0 1px 0 0 #DDD;
+	-webkit-box-shadow: inset 0 1px 0 0 #f5f5f5, 0 1px 0 0 #DDD;
+	font-size: 12px;
+	line-height: 1;
+	text-shadow: 0 1px 0px #EEE;
+	-webkit-background-clip: padding-box;
+	font-family: Helvetica, Arial;
+	border-color: #CECECE #BCBCBC #A4A4A4;
+	border-style: solid;
+	border-width: 1px;
+}
+/*images preview*/
+
+.images-result a {
+	float: left;
+	margin: 5px;
+	max-width: 100px;
+	overflow: hidden;
+}
+
+.images-result.big a {
+	display: block;
+	text-align: center;
+	width: 132px !important;
+	max-width: 132px !important;
+}
+
+.images-result a img {
+	max-height: 75px;
+}
+
+.images-result.big a img {
+	height: 100px;
+	max-height: 100px;
+}
+
+.image-search-preview {
+	display: block;
+	margin: 3px 0 0 0;
+	padding: 3px;
+	border: 1px solid #ccc;
+	background: #fff;
+	z-index: 9999;
+	font-weight: normal;
+	color: #000;
+	text-decoration: none !important;
+}
+
+ul.ui-autocomplete.user { min-width: 195px }

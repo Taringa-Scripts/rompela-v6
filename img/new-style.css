@@ -1,0 +1,270 @@
+/* Hecho por ouch01 */
+
+.box:not(.sticky) > .title{
+	background: #fff !important;
+	border-bottom: solid 1px #3079C9;
+	margin-bottom: 5px;
+}
+
+.box:not(.sticky) > .title h2{
+	font-family: Trebuchet MS;
+	border-bottom: solid 5px #3079C9;
+	text-transform: uppercase;
+	color: #3079C9;
+	font-size: 14px !important;
+	padding-right: 0;
+}
+
+.box:not(.sticky) > .title h2.author-nick{
+	text-transform: none;
+}
+
+.new-box{
+	padding: 10px;
+	background: #fff;
+	border: solid 1px #ddd;
+	border-radius: 5px;
+	text-align: center;
+}
+
+.new-box.spaced{
+	margin: 7px 0;
+}
+
+.new-box.home_stats{
+	color: #3079C9;
+}
+
+.new-box.home_stats div{
+	display: inline-block;
+	width: 24%;
+}
+
+.new-box.home_stats div strong{
+	display: block;
+}
+
+.list.new-list .list-element{
+	border: solid 1px #ddd;
+	border-radius: 5px;
+	margin: 2px;
+	padding: 5px 9px;
+}
+
+.list.new-list .list-element > a{
+	color: #3079C9;
+}
+
+.highlight-data{
+	width: 225px;
+}
+
+.list-element img{
+	margin-left: 5px;
+}
+
+.list .list-element img.floatR.hastipsy:hover{
+	opacity: .5;
+}
+
+/* Shouts en la home */
+
+.homeLastShouts .activity-element{
+	padding: 5px;
+}
+
+.homeLastShouts .activity-element .activity-content{
+	padding: 10px !important;
+	width: 220px;
+}
+
+.homeLastShouts .activity-element .activity-content > .floatL{
+	width: 170px;
+}
+
+.homeLastShouts .activity-element .activity-content .avatar img{
+	width: 32px;
+	height: 32px;
+	border-color: #ccc;
+	box-shadow: none;
+}
+
+.homeLastShouts .activity-element .activity-content .activity-header .s-action-list{
+	right: -12px;
+}
+
+.homeLastShouts .activity-element .activity-content .activity-header .s-action-list .s-delete:hover ul{
+	display: block !important;
+}
+
+.homeLastShouts .activity-element .activity-content .avatar{
+	margin-right: 10px;
+}
+
+.homeLastShouts .activity-element .activity-content p{
+	font-size: 9pt;
+}
+
+.homeLastShouts .activity-element .shout-footer{
+	margin-left: 0 !important;
+	width: 240px;
+}
+
+.homeLastShouts .activity-element .activity-content iframe{
+	width: 175px;
+	height: 125px;
+}
+
+.homeLastShouts .activity-element .activity-content .image-shout-content img{
+	max-width: 175px;
+}
+
+
+/* Nuevo diseño de comentarios - Hecho por @ouch01, 2014 | Basado en el diseño de @to-up, pero bien hecho, no como el código y acabado de esa porquería. */
+
+.new-comment{
+	margin: 10px 0;
+	box-shadow: 0 1px 3px rgba(0,0,0,.1);
+	border-radius: 2px; /* to fix white corner over the shadow */
+}
+
+.new-comment:hover{
+	box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+
+.new-comment .top-detail{
+	height: 12px;
+	background: url(new-comment-detail.png) repeat-x #33B833;
+	border-radius: 3px 3px 0 0;
+}
+
+.new-comment.author .top-detail{
+	background-color: #498AFF;
+}
+
+.new-comment.own .top-detail{
+	background-color: #FF4949;
+}
+.new-comment .main{
+	border: solid 1px #D1D7E6;
+	border-top: none;
+	border-radius: 0 0 3px 3px;
+	overflow: hidden;
+}
+
+.new-comment .main .user{
+	padding: 10px;
+	width: 56px;
+}
+
+.new-comment .main .user .avatar-48{
+	padding: 2px;
+	border: solid 1px #D1D7E6;
+}
+
+.new-comment .main .user .user-actions{
+	margin-top: 10px;
+}
+
+.new-comment .main .user .user-actions .btn{
+	font-size: 7.5pt;
+	padding: 2px 4px;
+	margin: 0;
+}
+
+.new-comment .main .cont{
+	border-left: solid 1px #D1D7E6;
+	/*min-height: 105px;*/
+	width: 631px;
+}
+
+.new-comment .main .cont .comm-cont{
+	padding: 10px;
+	min-height: 55px;
+}
+
+.new-comment .main .cont .comm-cont .comm-title{
+	padding-bottom: 7px;
+}
+
+.new-comment .main .cont .comm-cont .comm-title a.nick{
+	font-size: 10.5pt;
+}
+
+.new-comment .main .cont .comm-cont .comm-title span.time{
+	font-size: 8pt;
+	color: #9DA7B0;
+	vertical-align: text-bottom;
+}
+
+.new-comment .main .cont .comm-cont .comm-title span.votes{
+	font-weight: bold;
+	line-height: 1;
+}
+
+.new-comment .main .cont .comm-cont .comm-title span.votes.pos{
+	color: #019701;
+}
+
+.new-comment .main .cont .comm-cont .comm-title span.votes.neg{
+	color: #CC0000;
+}
+
+.new-comment .main .cont .comm-cont .comm-body{
+	font-size: 13px;
+	overflow: hidden;
+	word-wrap: break-word;
+}
+
+.new-comment .main .cont .comm-actions{
+	background: #f2f2f2;
+	border-top: solid 1px #D1D7E6;
+	height: 32px;
+}
+
+.new-comment .main .cont .comm-actions a.action{
+	padding: 7px 10px;
+	border-right: solid 1px #D1D7E6;
+	font-weight: normal;
+	color: #555;
+	text-decoration: none;
+}
+
+.new-comment .main .cont .comm-actions a.action:hover{
+	opacity: .7;
+	color: #006595;
+}
+
+.new-comment .main .cont .comm-actions a.action span.aicon{
+	background: url(new-comment-actions.png) no-repeat;
+	display: block;
+	float: left;
+	width: 16px;
+	height: 16px;
+	margin-top: 2px;
+	margin-right: 5px;
+}
+
+.new-comment .main .cont .comm-actions a.action span.aicon.quote{
+	background-position: -8px -82px;
+}
+
+.new-comment .main .cont .comm-actions a.action span.aicon.delete{
+	background: url(close.png) no-repeat 3px 2px;
+}
+
+.new-comment .main .cont .comm-actions .comm-vote{
+	padding: 6px;
+}
+
+.new-comment .main .cont .comm-actions .comm-vote .vote{
+	background: url(new-comment-vote.png) no-repeat;
+	width: 19px;
+	height: 19px;
+	float: left;
+	margin-left: 5px;
+}
+
+.new-comment .main .cont .comm-actions .comm-vote .vote.neg{
+	background-position: 0 -19px;
+}
